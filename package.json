@@ -1,7 +1,7 @@
 {
   "name": "github-app-bot-user",
   "description": "A GitHub Action to get the bot user of a GitHub App, with user ID, login, name, and email for Git.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "private": true,
   "author": "Simon Lepel <simbo@simbo.de> (https://simbo.de)",
   "license": "MIT",
@@ -25,9 +25,8 @@
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "@actions/github": "^9.1.1",
-    "@octokit/plugin-throttling": "^11.0.5",
-    "@simbo/stringify-error": "^3.1.0"
+    "@simbo/github-actions-octokit": "^1.0.2",
+    "@simbo/github-actions-utils": "^1.1.0"
   },
   "devDependencies": {
     "@simbo/eslint-config": "^7.0.0",
